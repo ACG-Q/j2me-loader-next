@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_selection_download"
+        android:title="@string/online_download_selected"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_selection_cancel"
+        android:title="@string/online_cancel_selection"
+        android:icon="@drawable/ic_arrow_back"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/ic_refresh"
+        android:title="@string/online_refresh"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_sources"
+        android:icon="@drawable/ic_sources"
+        android:title="@string/online_sources_manage"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_queue"
+        android:icon="@drawable/ic_download"
+        android:title="@string/online_queue"
+        app:showAsAction="always" />
+</menu>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.playsoftware.j2meloader.applist.AppItemLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/app_list_edge"
+    android:layout_marginEnd="@dimen/app_list_edge"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/bg_app_item"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/app_item_padding_h"
+    android:paddingTop="@dimen/app_item_padding_v"
+    android:paddingEnd="@dimen/app_item_padding_h"
+    android:paddingBottom="@dimen/app_item_padding_v"
+    tools:showIn="@layout/fragment_apps_list">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/list_image"
+        android:layout_width="@dimen/app_icon_list"
+        android:layout_height="@dimen/app_icon_list"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_icon_placeholder"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.AppIcon"
+        tools:src="@mipmap/ic_launcher" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/list_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Example MIDlet Name" />
+
+        <TextView
+            android:id="@+id/list_author"
+            style="@style/TextViewVendor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="Example MIDlet Vendor Ltd." />
+    </LinearLayout>
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/row_check"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:clickable="false"
+        android:focusable="false"
+        android:visibility="gone"
+        tools:checked="true"
+        tools:visibility="visible" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/row_run"
+        style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="@string/sheet_run"
+        android:insetLeft="0dp"
+        android:insetRight="0dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="0dp"
+        android:paddingBottom="0dp"
+        app:cornerRadius="20dp"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.AppCircle"
+        app:icon="@drawable/ic_play"
+        app:iconGravity="textStart"
+        app:iconPadding="0dp"
+        app:iconSize="20dp"
+        app:iconTint="?attr/colorOnSecondaryContainer" />
+
+</ru.playsoftware.j2meloader.applist.AppItemLayout>

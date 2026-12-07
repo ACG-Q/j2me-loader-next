@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 分组标题：主色 12sp，对应 demo 的 .group-label -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/title"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="20dp"
+    android:paddingTop="18dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="6dp"
+    android:letterSpacing="0.03"
+    android:textColor="?attr/colorPrimary"
+    android:textSize="12sp"
+    android:textStyle="bold" />

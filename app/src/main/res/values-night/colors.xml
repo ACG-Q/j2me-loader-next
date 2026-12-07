@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== Material3 语义色（深色） ========== -->
+    <color name="md_primary">#BAC3FF</color>
+    <color name="md_on_primary">#1A2A87</color>
+    <color name="md_primary_container">#333D8F</color>
+    <color name="md_on_primary_container">#DFE0FF</color>
+    <color name="md_primary_pressed">#8E97DC</color>
+
+    <color name="md_secondary">#C4C4DD</color>
+    <color name="md_on_secondary">#2D2F42</color>
+    <color name="md_secondary_container">#434559</color>
+    <color name="md_on_secondary_container">#E0E1F9</color>
+
+    <color name="md_tertiary">#E6BAD9</color>
+    <color name="md_on_tertiary">#45263F</color>
+    <color name="md_tertiary_container">#5E3C57</color>
+    <color name="md_on_tertiary_container">#FFD7F1</color>
+
+    <color name="md_surface">#131318</color>
+    <color name="md_on_surface">#E5E1E6</color>
+    <color name="md_surface_container">#1F1F25</color>
+    <color name="md_surface_container_low">#17171C</color>
+    <color name="md_surface_container_lowest">#0D0D11</color>
+    <color name="md_surface_container_highest">#33333B</color>
+    <color name="md_surface_container_high">#2A2A30</color>
+    <color name="md_surface_variant">#46464F</color>
+    <color name="md_on_surface_variant">#C7C5D0</color>
+
+    <color name="md_outline">#918F9A</color>
+    <color name="md_outline_variant">#46464F</color>
+
+    <color name="md_error">#FFB4AB</color>
+    <color name="md_on_error">#690005</color>
+    <color name="md_error_container">#93000A</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+
+    <!-- ========== 旧名兼容 ========== -->
+    <color name="primary">@color/md_primary</color>
+    <color name="primary_dark">@color/md_surface</color>
+    <color name="accent">@color/md_primary</color>
+    <color name="background">@color/md_surface</color>
+    <color name="text_primary">@color/md_on_surface</color>
+    <color name="text_secondary">@color/md_on_surface_variant</color>
+    <color name="btn_bg_normal">@color/md_primary_container</color>
+    <color name="btn_bg_pressed">@color/md_primary</color>
+    <color name="config_card">@color/md_surface_container</color>
+
+</resources>

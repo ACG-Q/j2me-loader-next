@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- MIDlet 的 file:// 连接要把任意路径转成 content:// 交给系统，因此放开全路径 -->
+    <root-path
+        name="root"
+        path="." />
+</paths>

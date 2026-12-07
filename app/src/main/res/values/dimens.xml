@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="height_config_row">40dp</dimen>
+
+    <!-- 应用列表尺寸 token -->
+    <dimen name="app_item_corner">12dp</dimen>
+    <dimen name="app_item_stroke">2dp</dimen>
+    <dimen name="app_item_padding_h">16dp</dimen>
+    <dimen name="app_item_padding_v">10dp</dimen>
+    <dimen name="app_icon_list">44dp</dimen>
+    <dimen name="app_icon_grid">56dp</dimen>
+    <dimen name="app_list_edge">12dp</dimen>
+    <!-- 网格列宽基准：改卡片尺寸时同步 AppsListFragment 里的除数 -->
+    <dimen name="app_grid_column">110dp</dimen>
+    <dimen name="toolbar_height">64dp</dimen>
+</resources>

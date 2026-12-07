@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="isAtLeastQ">false</bool>
+    <!-- 浅色主题下状态栏用深色图标 -->
+    <bool name="light_status_bar">true</bool>
+</resources>

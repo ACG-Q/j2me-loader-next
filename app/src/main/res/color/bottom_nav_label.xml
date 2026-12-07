@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 文字在底栏容器色上，选中用 onSurface、未选中 onSurfaceVariant（M3 导航栏规范） -->
+    <item android:color="?attr/colorOnSurface" android:state_checked="true" />
+    <item android:color="?attr/colorOnSurfaceVariant" />
+</selector>

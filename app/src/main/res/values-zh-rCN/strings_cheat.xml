@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sheet_cheat">作弊面板</string>
+    <string name="cheat_config_title">作弊面板</string>
+    <string name="cheat_config_hint">勾选承载数值的类。改字节码只在重新生成 dex 时做一次，之后面板直接改运行中的字段。类名右侧的「已存 N」是这个类已收藏的作弊项，超过 0 说明它已经够用，其余类可以不勾，注入越少越轻。原始 jar 和 dex 都会备份，随时能还原。</string>
+    <string name="cheat_search_hint">筛选类名</string>
+    <string name="cheat_select_all">全选当前显示</string>
+    <string name="cheat_selected_fmt">已选 %1$d 个类</string>
+    <string name="cheat_apply">注入</string>
+    <string name="cheat_restore">还原原始包</string>
+    <string name="cheat_loading_classes">正在读取类列表…</string>
+    <string name="cheat_classes_found">这个 jar 里共 %1$d 个类</string>
+    <string name="cheat_applying">正在改写字节码并重新生成 dex…</string>
+    <string name="cheat_applied_fmt">已注入 %1$d 个类，重启游戏后生效</string>
+    <string name="cheat_restart_hint">改完了，把游戏完全退出再重新进入</string>
+    <string name="cheat_restoring">正在还原原始 jar 和 dex…</string>
+    <string name="cheat_restored">已还原成原始包</string>
+    <string name="cheat_failed_fmt">失败：%1$s</string>
+    <string name="cheat_no_app">找不到游戏目录</string>
+    <string name="cheat_more_classes">另有 %1$d 个未显示，用上面的筛选</string>
+    <string name="cheat_select_first">先勾选至少一个类</string>
+    <string name="cheat_panel_entry">打开作弊面板</string>
+    <string name="cheat_panel_title">作弊面板</string>
+    <string name="cheat_close">关闭</string>
+    <string name="cheat_back">返回上级</string>
+    <string name="cheat_next_instance">下一个实例</string>
+    <string name="cheat_no_instances">还没捕获到对象，先进游戏关卡</string>
+    <string name="cheat_instance_fmt">实例 %1$d / %2$d</string>
+    <string name="cheat_status_fmt">%1$s · %2$d 个字段</string>
+    <string name="cheat_panel_hint">检索：点数值可改写，长按可存成作弊项；点「→ 类名」进入它持有的对象。使用：只列收藏项，点数值直接改。</string>
+    <string name="cheat_written">%1$s 已写入，下一帧生效</string>
+    <string name="cheat_bad_value">这个值填不进去</string>
+    <string name="cheat_current_patched">当前已注入 %1$d 个类</string>
+    <string name="cheat_tab_search">搜索</string>
+    <string name="cheat_tab_use">收藏</string>
+    <string name="cheat_tab_use_count">收藏 · %1$d</string>
+    <string name="cheat_search_fields_hint">搜类名、字段名或数值</string>
+    <string name="cheat_search_status_fmt">显示 %1$d 项 · 共 %2$d 个字段</string>
+    <string name="cheat_search_empty">没有匹配的字段，换个关键词试试</string>
+    <string name="cheat_search_more_fmt">已显示 %1$d 项，另有 %2$d 项，请缩小关键词</string>
+    <string name="cheat_group_fmt">%1$s  ·  实例 #%2$d</string>
+    <string name="cheat_crumb_fmt">当前：%1$s</string>
+    <string name="cheat_bookmark_title">存为作弊项</string>
+    <string name="cheat_bookmark_name_hint">起个认得出的名字，比如「金币」</string>
+    <string name="cheat_bookmark_need_value">引用字段不能直接改，点进去再长按里面的数值</string>
+    <string name="cheat_bookmark_saved">「%1$s」已存到「使用」板块</string>
+    <string name="cheat_no_bookmarks">还没有作弊项。去「检索」找到字段后长按保存。</string>
+    <string name="cheat_use_status_fmt">%1$d 个作弊项 · 点数值改写</string>
+    <string name="cheat_bookmark_missing_short">未捕获</string>
+    <string name="cheat_bookmark_missing">这个对象还没创建，先进关卡或等它出现</string>
+    <string name="cheat_write_all_hint">写入该类所有存活实例</string>
+    <string name="cheat_written_all">%1$s 已写入 %2$d 个对象</string>
+    <string name="cheat_rename">重命名</string>
+    <string name="cheat_delete">删除</string>
+    <string name="cheat_show_search_title">游戏内显示「检索」板块</string>
+    <string name="cheat_show_search_summary">开着：游戏中能浏览全部字段、长按收藏作弊项，适合第一次摸索。关掉：游戏内只剩「使用」，面板更轻、打开更快。</string>
+    <string name="cheat_saved_badge_fmt">已存 %1$d</string>
+    <string name="cheat_help_button">查看完整用法</string>
+    <string name="cheat_help_title">作弊面板用法</string>
+    <string name="cheat_search_off_hint">检索板块已在配置页关闭，这里只显示已存的作弊项</string>
+    <string name="cheat_not_injected">这个游戏还没注入作弊类，请先去游戏库的「作弊面板」注入</string>
+    <string name="cheat_panel_hint_use_only">这里只有收藏的作弊项，点数值直接改；要新增请到配置页开启「检索」板块。</string>
+    <string-array name="cheat_help_lines">
+        <item>1. 游戏库长按游戏 → 作弊面板 → 勾选承载数值的类，点「注入」。勾得越少越轻：右侧有「已存 N」的类优先保留，其余可以不勾。</item>
+        <item>2. 进游戏后，点顶部 ⋮ 菜单里的「作弊面板」；如果关掉了顶部工具栏，界面右侧会有一个可拖动的圆形按钮。</item>
+        <item>3. 「检索」里可以按类名、字段名或数值搜索。点数值可先试改看画面变化，点绿色的「→ 类名」能进入它持有的对象继续找。</item>
+        <item>4. 在可写的数值上长按 → 起个名字保存，它就成了「使用」里的一个作弊项。保存会记在游戏目录里，换游戏版本才会失效。</item>
+        <item>5. 「使用」只列收藏项，点数值直接写入，同类所有存活实例会一起改；长按可重命名或删除。</item>
+        <item>6. 已经收藏够了，可以把「游戏内显示检索板块」关掉，游戏里面板只留使用页，打开更快。</item>
+        <item>7. 想恢复原样：本页「还原原始包」。</item>
+    </string-array>
+
+    <string name="cheat_value_hint">数值</string>
+    <string name="cheat_capped_fmt">另有 %1$d 个实例未跟踪</string>
+    <string name="cheat_drill_limit">下钻太深了，换个浅一点的字段</string>
+
+    <string name="cheat_tab_observe">观察</string>
+    <string name="cheat_observe_btn">观察 3 秒</string>
+    <string name="cheat_observe_desc">点一下面板就会收起。回游戏打一下怪、捡个金币，3 秒后自己弹回来，只列这期间变了的数字。</string>
+    <string name="cheat_observe_idle">点上面的按钮，然后回游戏玩 3 秒。</string>
+    <string name="cheat_observe_status_fmt">这 3 秒里有 %1$d 个数字变了</string>
+    <string name="cheat_observe_empty">这 3 秒没有数字变化：回游戏做一个会改数值的动作再来。</string>
+    <string name="cheat_search_value_hint">游戏里看到的数值</string>
+    <string name="cheat_scan_btn">扫描</string>
+    <string name="cheat_search_desc">输入数值后扫描整个游戏的内存。出结果后，同一个按钮会在当前结果里再搜。</string>
+    <string name="cheat_search_idle">输入数值后点「扫描」，再一轮轮缩小。</string>
+    <string name="cheat_refine_btn">继续筛（只留变过的）</string>
+    <string name="cheat_refine_desc">已有结果：换成新的数值再点按钮，就在这几个里面筛。想从头来就点右侧「换个数重扫」。</string>
+    <string name="cheat_round_fmt">第 %1$d 轮 · 剩 %2$d 个</string>
+    <string name="cheat_first_result_fmt">第 1 轮 · %1$d 个候选</string>
+    <string name="cheat_verify_btn">回游戏验证</string>
+    <string name="cheat_verify_title">改完了，回游戏看一眼</string>
+    <string name="cheat_verify_desc">生效的那行往右滑收藏，不是它的往左滑删掉。</string>
+    <string name="cheat_fold_fmt">展开其余 %1$d 个</string>
+    <string name="cheat_swipe_saved_fmt">已收藏：%1$s</string>
+    <string name="cheat_swipe_hidden">本轮隐藏了这一条</string>
+    <string name="cheat_refine_empty">没筛到东西：回游戏让数真的变一下再来。</string>
+    <string name="cheat_swipe_note">→ 右滑收藏 · ← 左滑本轮隐藏</string>
+
+    <string name="cheat_auto_coin">金币</string>
+    <string name="cheat_auto_hp">生命</string>
+    <string name="cheat_auto_mp">魔法</string>
+    <string name="cheat_auto_score">分数</string>
+    <string name="cheat_auto_level">等级</string>
+    <string name="cheat_auto_gem">钻石</string>
+    <string name="cheat_enter_value">先输入你在游戏里看到的数值</string>
+
+    <string name="cheat_tab_search_count">搜索 · %1$d</string>
+    <string name="cheat_swipe_saved_short">收藏</string>
+    <string name="cheat_swipe_hidden_short">本轮隐藏</string>
+    <string name="cheat_reset_btn">换个数重扫</string>
+
+    <string name="cheat_type_auto">自动</string>
+    <string name="cheat_type_int">整数</string>
+    <string name="cheat_type_float">小数</string>
+    <string name="cheat_type_text">文本</string>
+    <string name="cheat_speed_title">游戏加速</string>
+    <string name="cheat_speed_entry">加速</string>
+    <string name="cheat_speed_hint">把游戏自己的 sleep 按倍率缩短来快进。升级后需要重新注入一次才生效。</string>
+    <string name="cheat_speed_fmt">已设为 %1$s</string>
+    <string name="cheat_enter_text">输入文本</string>
+    <string name="cheat_pick_inner">选择要改的数值</string>
+    <string name="cheat_pick_inner_hint">这个字段是对象，先从里面挑一个数值，选完就能直接改。</string>
+    <string name="cheat_rescan_btn">在 %1$d 个结果中再搜</string>
+    <string name="cheat_refine_keep_fmt">剩 %1$d 个</string>
+    <string name="cheat_pick_inner_empty">这个对象里没有可直接改的数值</string>
+    <string name="cheat_refine_empty_keep">当前结果里没有这个数，已保留原结果，换个值再试</string>
+    <string name="cheat_ref_sibling_fmt">这个「%1$s」是 %2$s（对象），里面是精灵参数，没有你要的数。\n同类里还有一个同名的 %3$s 字段，当前 = %4$s。要改它吗？</string>
+    <string name="cheat_ref_use_number">改数值字段 = %1$s</string>
+    <string name="cheat_ref_expand">还是展开对象</string>
+    <string name="cheat_log_btn">日志</string>
+    <string name="cheat_log_title">作弊面板日志</string>
+    <string name="cheat_log_copy">复制</string>
+    <string name="cheat_log_copied">日志已复制，可直接粘贴发给我</string>
+    <string name="cheat_log_clear">清空</string>
+    <string name="cheat_same_name_title">有 %2$d 个字段都叫「%1$s」，选一个</string>
+</resources>

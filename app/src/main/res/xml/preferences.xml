@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  设置页保持 androidx.preference：原有 key 与全部逻辑不变，只按 M3 分组重排（显示 / 运行 / 存储 / 实验性 / 其他）。
+  新增 key 仅 pref_download_dir（下载目录）。
+-->
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <PreferenceCategory android:title="@string/pref_category_display">
+        <Preference
+            android:key="pref_theme"
+            android:summary="@string/pref_theme_summary"
+            android:title="@string/theme_section_mode" />
+        <Preference
+            android:key="pref_palette"
+            android:summary="@string/theme_section_palette"
+            android:title="@string/theme_section_palette" />
+        <ru.playsoftware.j2meloader.settings.DropdownPreference
+            android:key="pref_language"
+            android:summary="@string/pref_value_language_desc"
+            android:title="@string/pref_language"
+            app:persistent="false" />
+        <ru.playsoftware.j2meloader.settings.DropdownPreference
+            android:defaultValue="builtin"
+            android:entries="@array/pref_game_icon_entries"
+            android:summary="@string/pref_value_icon_desc"
+            android:entryValues="@array/pref_game_icon_values"
+            android:key="pref_game_icon"
+            android:title="@string/pref_game_icon_title" />
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="pref_black_background"
+            android:summary="@string/pref_black_background_summary"
+            android:title="@string/pref_black_background_title" />
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="pref_actionbar_switch"
+            android:summary="@string/pref_enable_actionbar_summary"
+            android:title="@string/pref_enable_actionbar_title" />
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="pref_statusbar_switch"
+            android:summary="@string/pref_enable_actionbar_summary"
+            android:title="@string/pref_enable_statusbar_title" />
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="pref_add_cutout_area"
+            android:summary="@string/pref_add_cutout_area_summary"
+            android:title="@string/pref_add_cutout_area_title"
+            app:isPreferenceVisible="false"
+            tools:isPreferenceVisible="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_runtime">
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="pref_wakelock_switch"
+            android:summary="@string/pref_wakelock_summary"
+            android:title="@string/pref_wakelock_title" />
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="pref_screenshot_switch"
+            android:summary="@string/pref_screenshot_summary"
+            android:title="@string/pref_screenshot_title" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="pref_vibration_switch"
+            android:summary="@string/pref_vibration_summary"
+            android:title="@string/pref_vibration_title" />
+        <Preference
+            android:key="pref_default_settings"
+            android:summary="@string/pref_profiles_summary"
+            android:title="@string/profiles" />
+        <Preference
+            android:key="emulator_dir"
+            android:title="@string/pref_emulator_dir"
+            tools:summary="/sdcard/J2ME-Loader" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_storage">
+        <ru.playsoftware.j2meloader.settings.DropdownPreference
+            android:defaultValue="app"
+            android:entries="@array/pref_download_dir_entries"
+            android:summary="@string/pref_download_dir_summary"
+            android:entryValues="@array/pref_download_dir_values"
+            android:key="pref_download_dir"
+            android:title="@string/pref_download_dir_title" />
+        <Preference
+            android:key="pref_storage_access"
+            android:summary="@string/storage_access_denied"
+            android:title="@string/pref_storage_access_title" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_experimental">
+        <SwitchPreferenceCompat
+            android:key="micro3d_using_message"
+            android:title="@string/pref_mascot_title"
+            android:summary="@string/pref_mascot_summary"
+            app:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_other">
+        <Preference
+            android:key="pref_backup"
+            android:summary="@string/pref_backup_summary"
+            android:title="@string/pref_backup" />
+    </PreferenceCategory>
+</androidx.preference.PreferenceScreen>

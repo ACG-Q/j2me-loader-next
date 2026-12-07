@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/tab_emulator"
+        android:icon="@drawable/ic_tab_emulator"
+        android:title="@string/tab_emulator" />
+
+    <item
+        android:id="@+id/tab_library"
+        android:icon="@drawable/ic_tab_library"
+        android:title="@string/tab_library" />
+</menu>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ThemeOverlay.App.Palette.Green" parent="">
+        <item name="colorPrimary">@color/pal_green_primary</item>
+        <item name="colorOnPrimary">@color/pal_green_onprimary</item>
+        <item name="colorPrimaryContainer">@color/pal_green_primarycontainer</item>
+        <item name="colorOnPrimaryContainer">@color/pal_green_onprimarycontainer</item>
+        <item name="colorSecondary">@color/pal_green_secondary</item>
+        <item name="colorOnSecondary">@color/pal_green_onsecondary</item>
+        <item name="colorSecondaryContainer">@color/pal_green_secondarycontainer</item>
+        <item name="colorOnSecondaryContainer">@color/pal_green_onsecondarycontainer</item>
+        <item name="colorTertiary">@color/pal_green_tertiary</item>
+        <item name="colorOnTertiary">@color/pal_green_ontertiary</item>
+        <item name="colorTertiaryContainer">@color/pal_green_tertiarycontainer</item>
+        <item name="colorOnTertiaryContainer">@color/pal_green_ontertiarycontainer</item>
+        <item name="colorSurface">@color/pal_green_surface</item>
+        <item name="colorOnSurface">@color/pal_green_onsurface</item>
+        <item name="colorSurfaceVariant">@color/pal_green_surfacevariant</item>
+        <item name="colorOnSurfaceVariant">@color/pal_green_onsurfacevariant</item>
+        <item name="colorSurfaceContainerLowest">@color/pal_green_surfacecontainerlowest</item>
+        <item name="colorSurfaceContainerLow">@color/pal_green_surfacecontainerlow</item>
+        <item name="colorSurfaceContainer">@color/pal_green_surfacecontainer</item>
+        <item name="colorSurfaceContainerHigh">@color/pal_green_surfacecontainerhigh</item>
+        <item name="colorSurfaceContainerHighest">@color/pal_green_surfacecontainerhighest</item>
+        <item name="colorOutline">@color/pal_green_outline</item>
+        <item name="colorOutlineVariant">@color/pal_green_outlinevariant</item>
+        <item name="colorError">@color/pal_green_error</item>
+        <item name="colorOnError">@color/pal_green_onerror</item>
+        <item name="colorErrorContainer">@color/pal_green_errorcontainer</item>
+        <item name="colorOnErrorContainer">@color/pal_green_onerrorcontainer</item>
+        <item name="colorAccent">@color/pal_green_primary</item>
+        <item name="android:colorBackground">@color/pal_green_surface</item>
+        <item name="android:windowBackground">@color/pal_green_surface</item>
+        <item name="android:statusBarColor">@color/pal_green_surface</item>
+        <item name="android:navigationBarColor">@color/pal_green_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Palette.Ocean" parent="">
+        <item name="colorPrimary">@color/pal_ocean_primary</item>
+        <item name="colorOnPrimary">@color/pal_ocean_onprimary</item>
+        <item name="colorPrimaryContainer">@color/pal_ocean_primarycontainer</item>
+        <item name="colorOnPrimaryContainer">@color/pal_ocean_onprimarycontainer</item>
+        <item name="colorSecondary">@color/pal_ocean_secondary</item>
+        <item name="colorOnSecondary">@color/pal_ocean_onsecondary</item>
+        <item name="colorSecondaryContainer">@color/pal_ocean_secondarycontainer</item>
+        <item name="colorOnSecondaryContainer">@color/pal_ocean_onsecondarycontainer</item>
+        <item name="colorTertiary">@color/pal_ocean_tertiary</item>
+        <item name="colorOnTertiary">@color/pal_ocean_ontertiary</item>
+        <item name="colorTertiaryContainer">@color/pal_ocean_tertiarycontainer</item>
+        <item name="colorOnTertiaryContainer">@color/pal_ocean_ontertiarycontainer</item>
+        <item name="colorSurface">@color/pal_ocean_surface</item>
+        <item name="colorOnSurface">@color/pal_ocean_onsurface</item>
+        <item name="colorSurfaceVariant">@color/pal_ocean_surfacevariant</item>
+        <item name="colorOnSurfaceVariant">@color/pal_ocean_onsurfacevariant</item>
+        <item name="colorSurfaceContainerLowest">@color/pal_ocean_surfacecontainerlowest</item>
+        <item name="colorSurfaceContainerLow">@color/pal_ocean_surfacecontainerlow</item>
+        <item name="colorSurfaceContainer">@color/pal_ocean_surfacecontainer</item>
+        <item name="colorSurfaceContainerHigh">@color/pal_ocean_surfacecontainerhigh</item>
+        <item name="colorSurfaceContainerHighest">@color/pal_ocean_surfacecontainerhighest</item>
+        <item name="colorOutline">@color/pal_ocean_outline</item>
+        <item name="colorOutlineVariant">@color/pal_ocean_outlinevariant</item>
+        <item name="colorError">@color/pal_ocean_error</item>
+        <item name="colorOnError">@color/pal_ocean_onerror</item>
+        <item name="colorErrorContainer">@color/pal_ocean_errorcontainer</item>
+        <item name="colorOnErrorContainer">@color/pal_ocean_onerrorcontainer</item>
+        <item name="colorAccent">@color/pal_ocean_primary</item>
+        <item name="android:colorBackground">@color/pal_ocean_surface</item>
+        <item name="android:windowBackground">@color/pal_ocean_surface</item>
+        <item name="android:statusBarColor">@color/pal_ocean_surface</item>
+        <item name="android:navigationBarColor">@color/pal_ocean_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Palette.Sunset" parent="">
+        <item name="colorPrimary">@color/pal_sunset_primary</item>
+        <item name="colorOnPrimary">@color/pal_sunset_onprimary</item>
+        <item name="colorPrimaryContainer">@color/pal_sunset_primarycontainer</item>
+        <item name="colorOnPrimaryContainer">@color/pal_sunset_onprimarycontainer</item>
+        <item name="colorSecondary">@color/pal_sunset_secondary</item>
+        <item name="colorOnSecondary">@color/pal_sunset_onsecondary</item>
+        <item name="colorSecondaryContainer">@color/pal_sunset_secondarycontainer</item>
+        <item name="colorOnSecondaryContainer">@color/pal_sunset_onsecondarycontainer</item>
+        <item name="colorTertiary">@color/pal_sunset_tertiary</item>
+        <item name="colorOnTertiary">@color/pal_sunset_ontertiary</item>
+        <item name="colorTertiaryContainer">@color/pal_sunset_tertiarycontainer</item>
+        <item name="colorOnTertiaryContainer">@color/pal_sunset_ontertiarycontainer</item>
+        <item name="colorSurface">@color/pal_sunset_surface</item>
+        <item name="colorOnSurface">@color/pal_sunset_onsurface</item>
+        <item name="colorSurfaceVariant">@color/pal_sunset_surfacevariant</item>
+        <item name="colorOnSurfaceVariant">@color/pal_sunset_onsurfacevariant</item>
+        <item name="colorSurfaceContainerLowest">@color/pal_sunset_surfacecontainerlowest</item>
+        <item name="colorSurfaceContainerLow">@color/pal_sunset_surfacecontainerlow</item>
+        <item name="colorSurfaceContainer">@color/pal_sunset_surfacecontainer</item>
+        <item name="colorSurfaceContainerHigh">@color/pal_sunset_surfacecontainerhigh</item>
+        <item name="colorSurfaceContainerHighest">@color/pal_sunset_surfacecontainerhighest</item>
+        <item name="colorOutline">@color/pal_sunset_outline</item>
+        <item name="colorOutlineVariant">@color/pal_sunset_outlinevariant</item>
+        <item name="colorError">@color/pal_sunset_error</item>
+        <item name="colorOnError">@color/pal_sunset_onerror</item>
+        <item name="colorErrorContainer">@color/pal_sunset_errorcontainer</item>
+        <item name="colorOnErrorContainer">@color/pal_sunset_onerrorcontainer</item>
+        <item name="colorAccent">@color/pal_sunset_primary</item>
+        <item name="android:colorBackground">@color/pal_sunset_surface</item>
+        <item name="android:windowBackground">@color/pal_sunset_surface</item>
+        <item name="android:statusBarColor">@color/pal_sunset_surface</item>
+        <item name="android:navigationBarColor">@color/pal_sunset_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Palette.Rose" parent="">
+        <item name="colorPrimary">@color/pal_rose_primary</item>
+        <item name="colorOnPrimary">@color/pal_rose_onprimary</item>
+        <item name="colorPrimaryContainer">@color/pal_rose_primarycontainer</item>
+        <item name="colorOnPrimaryContainer">@color/pal_rose_onprimarycontainer</item>
+        <item name="colorSecondary">@color/pal_rose_secondary</item>
+        <item name="colorOnSecondary">@color/pal_rose_onsecondary</item>
+        <item name="colorSecondaryContainer">@color/pal_rose_secondarycontainer</item>
+        <item name="colorOnSecondaryContainer">@color/pal_rose_onsecondarycontainer</item>
+        <item name="colorTertiary">@color/pal_rose_tertiary</item>
+        <item name="colorOnTertiary">@color/pal_rose_ontertiary</item>
+        <item name="colorTertiaryContainer">@color/pal_rose_tertiarycontainer</item>
+        <item name="colorOnTertiaryContainer">@color/pal_rose_ontertiarycontainer</item>
+        <item name="colorSurface">@color/pal_rose_surface</item>
+        <item name="colorOnSurface">@color/pal_rose_onsurface</item>
+        <item name="colorSurfaceVariant">@color/pal_rose_surfacevariant</item>
+        <item name="colorOnSurfaceVariant">@color/pal_rose_onsurfacevariant</item>
+        <item name="colorSurfaceContainerLowest">@color/pal_rose_surfacecontainerlowest</item>
+        <item name="colorSurfaceContainerLow">@color/pal_rose_surfacecontainerlow</item>
+        <item name="colorSurfaceContainer">@color/pal_rose_surfacecontainer</item>
+        <item name="colorSurfaceContainerHigh">@color/pal_rose_surfacecontainerhigh</item>
+        <item name="colorSurfaceContainerHighest">@color/pal_rose_surfacecontainerhighest</item>
+        <item name="colorOutline">@color/pal_rose_outline</item>
+        <item name="colorOutlineVariant">@color/pal_rose_outlinevariant</item>
+        <item name="colorError">@color/pal_rose_error</item>
+        <item name="colorOnError">@color/pal_rose_onerror</item>
+        <item name="colorErrorContainer">@color/pal_rose_errorcontainer</item>
+        <item name="colorOnErrorContainer">@color/pal_rose_onerrorcontainer</item>
+        <item name="colorAccent">@color/pal_rose_primary</item>
+        <item name="android:colorBackground">@color/pal_rose_surface</item>
+        <item name="android:windowBackground">@color/pal_rose_surface</item>
+        <item name="android:statusBarColor">@color/pal_rose_surface</item>
+        <item name="android:navigationBarColor">@color/pal_rose_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Palette.Violet" parent="">
+        <item name="colorPrimary">@color/pal_violet_primary</item>
+        <item name="colorOnPrimary">@color/pal_violet_onprimary</item>
+        <item name="colorPrimaryContainer">@color/pal_violet_primarycontainer</item>
+        <item name="colorOnPrimaryContainer">@color/pal_violet_onprimarycontainer</item>
+        <item name="colorSecondary">@color/pal_violet_secondary</item>
+        <item name="colorOnSecondary">@color/pal_violet_onsecondary</item>
+        <item name="colorSecondaryContainer">@color/pal_violet_secondarycontainer</item>
+        <item name="colorOnSecondaryContainer">@color/pal_violet_onsecondarycontainer</item>
+        <item name="colorTertiary">@color/pal_violet_tertiary</item>
+        <item name="colorOnTertiary">@color/pal_violet_ontertiary</item>
+        <item name="colorTertiaryContainer">@color/pal_violet_tertiarycontainer</item>
+        <item name="colorOnTertiaryContainer">@color/pal_violet_ontertiarycontainer</item>
+        <item name="colorSurface">@color/pal_violet_surface</item>
+        <item name="colorOnSurface">@color/pal_violet_onsurface</item>
+        <item name="colorSurfaceVariant">@color/pal_violet_surfacevariant</item>
+        <item name="colorOnSurfaceVariant">@color/pal_violet_onsurfacevariant</item>
+        <item name="colorSurfaceContainerLowest">@color/pal_violet_surfacecontainerlowest</item>
+        <item name="colorSurfaceContainerLow">@color/pal_violet_surfacecontainerlow</item>
+        <item name="colorSurfaceContainer">@color/pal_violet_surfacecontainer</item>
+        <item name="colorSurfaceContainerHigh">@color/pal_violet_surfacecontainerhigh</item>
+        <item name="colorSurfaceContainerHighest">@color/pal_violet_surfacecontainerhighest</item>
+        <item name="colorOutline">@color/pal_violet_outline</item>
+        <item name="colorOutlineVariant">@color/pal_violet_outlinevariant</item>
+        <item name="colorError">@color/pal_violet_error</item>
+        <item name="colorOnError">@color/pal_violet_onerror</item>
+        <item name="colorErrorContainer">@color/pal_violet_errorcontainer</item>
+        <item name="colorOnErrorContainer">@color/pal_violet_onerrorcontainer</item>
+        <item name="colorAccent">@color/pal_violet_primary</item>
+        <item name="android:colorBackground">@color/pal_violet_surface</item>
+        <item name="android:windowBackground">@color/pal_violet_surface</item>
+        <item name="android:statusBarColor">@color/pal_violet_surface</item>
+        <item name="android:navigationBarColor">@color/pal_violet_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Palette.Sand" parent="">
+        <item name="colorPrimary">@color/pal_sand_primary</item>
+        <item name="colorOnPrimary">@color/pal_sand_onprimary</item>
+        <item name="colorPrimaryContainer">@color/pal_sand_primarycontainer</item>
+        <item name="colorOnPrimaryContainer">@color/pal_sand_onprimarycontainer</item>
+        <item name="colorSecondary">@color/pal_sand_secondary</item>
+        <item name="colorOnSecondary">@color/pal_sand_onsecondary</item>
+        <item name="colorSecondaryContainer">@color/pal_sand_secondarycontainer</item>
+        <item name="colorOnSecondaryContainer">@color/pal_sand_onsecondarycontainer</item>
+        <item name="colorTertiary">@color/pal_sand_tertiary</item>
+        <item name="colorOnTertiary">@color/pal_sand_ontertiary</item>
+        <item name="colorTertiaryContainer">@color/pal_sand_tertiarycontainer</item>
+        <item name="colorOnTertiaryContainer">@color/pal_sand_ontertiarycontainer</item>
+        <item name="colorSurface">@color/pal_sand_surface</item>
+        <item name="colorOnSurface">@color/pal_sand_onsurface</item>
+        <item name="colorSurfaceVariant">@color/pal_sand_surfacevariant</item>
+        <item name="colorOnSurfaceVariant">@color/pal_sand_onsurfacevariant</item>
+        <item name="colorSurfaceContainerLowest">@color/pal_sand_surfacecontainerlowest</item>
+        <item name="colorSurfaceContainerLow">@color/pal_sand_surfacecontainerlow</item>
+        <item name="colorSurfaceContainer">@color/pal_sand_surfacecontainer</item>
+        <item name="colorSurfaceContainerHigh">@color/pal_sand_surfacecontainerhigh</item>
+        <item name="colorSurfaceContainerHighest">@color/pal_sand_surfacecontainerhighest</item>
+        <item name="colorOutline">@color/pal_sand_outline</item>
+        <item name="colorOutlineVariant">@color/pal_sand_outlinevariant</item>
+        <item name="colorError">@color/pal_sand_error</item>
+        <item name="colorOnError">@color/pal_sand_onerror</item>
+        <item name="colorErrorContainer">@color/pal_sand_errorcontainer</item>
+        <item name="colorOnErrorContainer">@color/pal_sand_onerrorcontainer</item>
+        <item name="colorAccent">@color/pal_sand_primary</item>
+        <item name="android:colorBackground">@color/pal_sand_surface</item>
+        <item name="android:windowBackground">@color/pal_sand_surface</item>
+        <item name="android:statusBarColor">@color/pal_sand_surface</item>
+        <item name="android:navigationBarColor">@color/pal_sand_surface</item>
+    </style>
+</resources>

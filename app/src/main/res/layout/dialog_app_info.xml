@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 游戏文件信息：标签 + 值的 M3 信息列表，替代原来只有「路径 + 大小」的一行文本 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="24dp">
+
+    <TextView
+        style="@style/AppInfoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/info_name" />
+
+    <TextView
+        android:id="@+id/info_name"
+        style="@style/AppInfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="GoosyPets Dragon" />
+
+    <TextView
+        style="@style/AppInfoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/info_vendor" />
+
+    <TextView
+        android:id="@+id/info_vendor"
+        style="@style/AppInfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Celander" />
+
+    <TextView
+        style="@style/AppInfoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/info_version" />
+
+    <TextView
+        android:id="@+id/info_version"
+        style="@style/AppInfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="1.1.3" />
+
+    <TextView
+        style="@style/AppInfoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/info_size" />
+
+    <TextView
+        android:id="@+id/info_size"
+        style="@style/AppInfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="286 KB" />
+
+    <TextView
+        style="@style/AppInfoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/info_modified" />
+
+    <TextView
+        android:id="@+id/info_modified"
+        style="@style/AppInfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="2026/12/03 12:20" />
+
+    <TextView
+        style="@style/AppInfoLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/info_path" />
+
+    <TextView
+        android:id="@+id/info_path"
+        style="@style/AppInfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:textIsSelectable="true"
+        tools:text="/storage/emulated/0/Android/data/…/converted/GoosyPets Dragon" />
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_pause_all"
+        android:icon="@drawable/ic_pause"
+        android:title="@string/online_queue_pause_all"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_resume_all"
+        android:icon="@drawable/ic_download"
+        android:title="@string/online_queue_resume_all"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_clear_finished"
+        android:title="@string/online_queue_clear"
+        app:showAsAction="never" />
+</menu>

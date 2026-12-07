@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sheet_cheat">Cheat panel</string>
+    <string name="cheat_config_title">Cheat panel</string>
+    <string name="cheat_config_hint">Pick the classes that hold the values you want to change. Bytecode is rewritten once, when the jar is re-dexed. N saved means that class already has cheats, so you can skip the rest and keep injection light. The original jar and dex are backed up and can be restored.</string>
+    <string name="cheat_search_hint">Filter classes</string>
+    <string name="cheat_select_all">Select visible</string>
+    <string name="cheat_selected_fmt">%1$d selected</string>
+    <string name="cheat_apply">Inject</string>
+    <string name="cheat_restore">Restore original</string>
+    <string name="cheat_loading_classes">Reading classes…</string>
+    <string name="cheat_classes_found">%1$d classes in this jar</string>
+    <string name="cheat_applying">Rewriting bytecode and re-dexing…</string>
+    <string name="cheat_applied_fmt">Injected %1$d classes. Restart the game to take effect.</string>
+    <string name="cheat_restart_hint">Done. Quit the game completely and start it again.</string>
+    <string name="cheat_restoring">Restoring the original jar and dex…</string>
+    <string name="cheat_restored">Restored. Original jar and dex are back.</string>
+    <string name="cheat_failed_fmt">Failed: %1$s</string>
+    <string name="cheat_no_app">Game folder not found</string>
+    <string name="cheat_more_classes">…and %1$d more, narrow the filter</string>
+    <string name="cheat_select_first">Pick at least one class</string>
+    <string name="cheat_panel_entry">Open cheat panel</string>
+    <string name="cheat_panel_title">Cheat panel</string>
+    <string name="cheat_close">Close</string>
+    <string name="cheat_back">Up</string>
+    <string name="cheat_next_instance">Next instance</string>
+    <string name="cheat_no_instances">No object captured yet. Enter a level first.</string>
+    <string name="cheat_instance_fmt">Instance %1$d / %2$d</string>
+    <string name="cheat_status_fmt">%1$s · %2$d fields</string>
+    <string name="cheat_panel_hint">Watch: play 3 seconds, only changed numbers are listed. Search: narrow it down round by round. Cheats: saved items, tap a value to write.</string>
+    <string name="cheat_written">%1$s written, effective next frame</string>
+    <string name="cheat_bad_value">Invalid value</string>
+    <string name="cheat_current_patched">Currently injected: %1$d classes</string>
+    <string name="cheat_tab_search">Search</string>
+    <string name="cheat_tab_use">Cheats</string>
+    <string name="cheat_tab_use_count">Cheats · %1$d</string>
+    <string name="cheat_search_fields_hint">Search class, field or value</string>
+    <string name="cheat_search_status_fmt">%1$d shown · %2$d fields</string>
+    <string name="cheat_search_empty">No field matches. Try another keyword.</string>
+    <string name="cheat_search_more_fmt">%1$d shown, %2$d more. Narrow the keyword.</string>
+    <string name="cheat_group_fmt">%1$s  ·  instance #%2$d</string>
+    <string name="cheat_crumb_fmt">Inside: %1$s</string>
+    <string name="cheat_bookmark_title">Save as cheat</string>
+    <string name="cheat_bookmark_name_hint">Give it a name you will recognise, like Coins</string>
+    <string name="cheat_bookmark_need_value">Reference fields cannot be changed directly. Open it, then long-press a number inside.</string>
+    <string name="cheat_bookmark_saved">%1$s saved to the Cheats tab</string>
+    <string name="cheat_no_bookmarks">No cheats yet. Find a field in Search and long-press to save it.</string>
+    <string name="cheat_use_status_fmt">%1$d cheats · tap a value to write</string>
+    <string name="cheat_bookmark_missing_short">—</string>
+    <string name="cheat_bookmark_missing">This object does not exist yet. Enter a level first.</string>
+    <string name="cheat_write_all_hint">Writes every live instance of this class</string>
+    <string name="cheat_written_all">%1$s written to %2$d objects</string>
+    <string name="cheat_rename">Rename</string>
+    <string name="cheat_delete">Delete</string>
+    <string name="cheat_show_search_title">Show Search tab in game</string>
+    <string name="cheat_show_search_summary">On: browse every field in game and long-press to save cheats, best for first-time exploring. Off: only the Cheats tab in game, lighter and faster.</string>
+    <string name="cheat_saved_badge_fmt">%1$d saved</string>
+    <string name="cheat_help_button">Full guide</string>
+    <string name="cheat_help_title">How the cheat panel works</string>
+    <string name="cheat_search_off_hint">The Search tab is off in settings. Only saved cheats are shown here.</string>
+    <string name="cheat_not_injected">This game has no cheat classes injected yet. Use Cheat panel from the game library first.</string>
+    <string name="cheat_panel_hint_use_only">Only saved cheats here. Tap a value to write it; turn on Watch/Search in settings to add more.</string>
+    <string-array name="cheat_help_lines">
+        <item>1. Long-press a game in the library, open Cheat panel, tick the classes that hold your values, tap Inject. Fewer classes is lighter: keep the ones showing N saved first and skip the rest.</item>
+        <item>2. In game, open Cheat panel from the top overflow menu; with the toolbar turned off there is a draggable round button on the right edge.</item>
+        <item>3. In Search you can filter by class, field or value. Tap a value to try writing it, tap a green class name to open the object it points to.</item>
+        <item>4. Long-press a writable value and name it: it becomes a cheat in the Cheats tab, stored in the game folder.</item>
+        <item>5. Cheats lists only saved items. Tapping a value writes every live instance of that class; long-press to rename or delete.</item>
+        <item>6. Once you have enough saved, turn the in-game Search tab off so the panel only shows Cheats and opens faster.</item>
+        <item>7. To undo everything: Restore original on this page.</item>
+    </string-array>
+
+    <string name="cheat_value_hint">Value</string>
+    <string name="cheat_capped_fmt">%1$d more instances not tracked</string>
+    <string name="cheat_drill_limit">Too deep, open a shallower field</string>
+
+    <string name="cheat_tab_observe">Watch</string>
+    <string name="cheat_observe_btn">Watch 3 sec</string>
+    <string name="cheat_observe_desc">Tap it and the panel closes. Kill a monster or pick a coin, then it comes back by itself and lists only the numbers that changed.</string>
+    <string name="cheat_observe_idle">Press the button, then go play for 3 seconds.</string>
+    <string name="cheat_observe_status_fmt">%1$d numbers changed in those 3 seconds</string>
+    <string name="cheat_observe_empty">Nothing changed. Do something in game that alters a number, then try again.</string>
+    <string name="cheat_search_value_hint">Value seen in game</string>
+    <string name="cheat_scan_btn">Scan</string>
+    <string name="cheat_search_desc">Type the value and scan over the whole game. Once results appear, the same button searches inside those results.</string>
+    <string name="cheat_search_idle">Enter the value and tap Scan, then narrow it down round by round.</string>
+    <string name="cheat_refine_btn">Continue (changed only)</string>
+    <string name="cheat_refine_desc">Results in hand: type another value and hit the button to narrow down. Clear the field to start over.</string>
+    <string name="cheat_round_fmt">Round %1$d · %2$d left</string>
+    <string name="cheat_first_result_fmt">Round 1 · %1$d candidates</string>
+    <string name="cheat_verify_btn">Back to game</string>
+    <string name="cheat_verify_title">Written. Check in game.</string>
+    <string name="cheat_verify_desc">Swipe right on the one that worked, left on the ones that did not.</string>
+    <string name="cheat_fold_fmt">Show %1$d more</string>
+    <string name="cheat_swipe_saved_fmt">Saved: %1$s</string>
+    <string name="cheat_swipe_hidden">Hidden for this round</string>
+    <string name="cheat_refine_empty">Nothing narrowed down. Make the number really change in game, then try again.</string>
+    <string name="cheat_swipe_note">→ swipe right to save · ← swipe left to hide</string>
+
+    <string name="cheat_auto_coin">Coins</string>
+    <string name="cheat_auto_hp">HP</string>
+    <string name="cheat_auto_mp">MP</string>
+    <string name="cheat_auto_score">Score</string>
+    <string name="cheat_auto_level">Level</string>
+    <string name="cheat_auto_gem">Gems</string>
+    <string name="cheat_enter_value">Enter the value first</string>
+
+    <string name="cheat_tab_search_count">Search · %1$d</string>
+    <string name="cheat_swipe_saved_short">Save</string>
+    <string name="cheat_swipe_hidden_short">Hide</string>
+    <string name="cheat_reset_btn">New value</string>
+
+    <string name="cheat_type_auto">Auto</string>
+    <string name="cheat_type_int">Int</string>
+    <string name="cheat_type_float">Float</string>
+    <string name="cheat_type_text">Text</string>
+    <string name="cheat_speed_title">Game speed</string>
+    <string name="cheat_speed_entry">Game speed</string>
+    <string name="cheat_speed_hint">Fast-forwards the game by shortening its own sleep calls. Needs the game to be injected again after upgrading.</string>
+    <string name="cheat_speed_fmt">%1$s selected</string>
+    <string name="cheat_enter_text">Enter text</string>
+    <string name="cheat_pick_inner">Pick a number to edit</string>
+    <string name="cheat_pick_inner_hint">Pick a number inside this object, then edit it directly.</string>
+    <string name="cheat_rescan_btn">Search in %1$d</string>
+    <string name="cheat_refine_keep_fmt">%1$d left</string>
+    <string name="cheat_pick_inner_empty">Nothing editable inside this object.</string>
+    <string name="cheat_refine_empty_keep">No match in the current results. Kept them so you can adjust.</string>
+    <string name="cheat_ref_sibling_fmt">"%1$s" is a %2$s object — it holds sprite geometry, not your number.\nThe same class also has a %3$s field named "%1$s", currently %4$s. Change that one?</string>
+    <string name="cheat_ref_use_number">Use the number (%1$s)</string>
+    <string name="cheat_ref_expand">Open the object</string>
+    <string name="cheat_log_btn">Log</string>
+    <string name="cheat_log_title">Cheat panel log</string>
+    <string name="cheat_log_copy">Copy</string>
+    <string name="cheat_log_copied">Log copied — paste it into the chat</string>
+    <string name="cheat_log_clear">Clear</string>
+    <string name="cheat_same_name_title">%2$d fields are all named \"%1$s\" — pick one</string>
+</resources>

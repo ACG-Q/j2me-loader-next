@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cheat_value_hint">數值</string>
+    <string name="cheat_capped_fmt">另有 %1$d 個實例未追蹤</string>
+    <string name="cheat_drill_limit">下鑽太深了，換個淺一點的欄位</string>
+
+    <string name="cheat_tab_observe">觀察</string>
+    <string name="cheat_observe_btn">觀察 3 秒</string>
+    <string name="cheat_observe_desc">點一下面板就会收起。回游戲打一下怪、捡個金币，3 秒后自己彈回来，只列這期间變了的数字。</string>
+    <string name="cheat_observe_idle">點上面的按钮，然后回游戲玩 3 秒。</string>
+    <string name="cheat_observe_status_fmt">這 3 秒里有 %1$d 個数字變了</string>
+    <string name="cheat_observe_empty">這 3 秒没有数字變化：回游戲做一個会改数值的动作再来。</string>
+    <string name="cheat_search_value_hint">游戲里看到的数值</string>
+    <string name="cheat_scan_btn">掃描</string>
+    <string name="cheat_search_desc">輸入數值後掃描整個遊戲的記憶體。有結果後，同一個按鈕會在目前結果裡再搜。</string>
+    <string name="cheat_search_idle">輸入数值后點「掃描」，再一輪輪缩小。</string>
+    <string name="cheat_refine_btn">继续筛（只留變过的）</string>
+    <string name="cheat_refine_desc">已有結果：換成新的數值再點按鈕，就在這幾個裡面篩。想從頭來就點右側「換個數重掃」。</string>
+    <string name="cheat_round_fmt">第 %1$d 輪 · 剩 %2$d 個</string>
+    <string name="cheat_first_result_fmt">第 1 輪 · %1$d 個候選</string>
+    <string name="cheat_verify_btn">回游戲验证</string>
+    <string name="cheat_verify_title">改完了，回游戲看一眼</string>
+    <string name="cheat_verify_desc">生效的那行往右滑收藏，不是它的往左滑刪掉。</string>
+    <string name="cheat_fold_fmt">展開其餘 %1$d 個</string>
+    <string name="cheat_swipe_saved_fmt">已收藏：%1$s</string>
+    <string name="cheat_swipe_hidden">本輪隱藏了這一条</string>
+    <string name="cheat_refine_empty">没筛到东西：回游戲让数真的變一下再来。</string>
+    <string name="cheat_swipe_note">→ 右滑收藏 · ← 左滑本輪隱藏</string>
+
+    <string name="cheat_auto_coin">金幣</string>
+    <string name="cheat_auto_hp">生命</string>
+    <string name="cheat_auto_mp">魔法</string>
+    <string name="cheat_auto_score">分數</string>
+    <string name="cheat_auto_level">等級</string>
+    <string name="cheat_auto_gem">鑽石</string>
+    <string name="cheat_enter_value">先輸入你在遊戲裡看到的數值</string>
+
+    <string name="cheat_tab_search_count">搜尋 · %1$d</string>
+    <string name="cheat_swipe_saved_short">收藏</string>
+    <string name="cheat_swipe_hidden_short">本輪隱藏</string>
+    <string name="cheat_reset_btn">換個數重掃</string>
+
+    <string name="cheat_type_auto">自動</string>
+    <string name="cheat_type_int">整數</string>
+    <string name="cheat_type_float">小數</string>
+    <string name="cheat_type_text">文字</string>
+    <string name="cheat_speed_title">遊戲加速</string>
+    <string name="cheat_speed_entry">加速</string>
+    <string name="cheat_speed_hint">把遊戲自己的 sleep 按倍率縮短來快進。升級後需要重新注入一次才生效。</string>
+    <string name="cheat_speed_fmt">已設為 %1$s</string>
+    <string name="cheat_enter_text">輸入文字</string>
+    <string name="cheat_pick_inner">選擇要改的數值</string>
+    <string name="cheat_pick_inner_hint">這個欄位是物件，先從裡面挑一個數值，選完就能直接改。</string>
+    <string name="cheat_rescan_btn">在 %1$d 個結果中再搜</string>
+    <string name="cheat_refine_keep_fmt">剩 %1$d 個</string>
+    <string name="cheat_pick_inner_empty">這個物件裡沒有可直接改的數值</string>
+    <string name="cheat_refine_empty_keep">目前結果裡沒有這個數，已保留原結果，換個值再試</string>
+    <string name="cheat_ref_sibling_fmt">這個「%1$s」是 %2$s（物件），裡面是精靈參數，沒有你要的數。\n同類裡還有一個同名的 %3$s 欄位，目前 = %4$s。要改它嗎？</string>
+    <string name="cheat_ref_use_number">改數值欄位 = %1$s</string>
+    <string name="cheat_ref_expand">還是展開物件</string>
+    <string name="cheat_log_btn">日誌</string>
+    <string name="cheat_log_title">作弊面板日誌</string>
+    <string name="cheat_log_copy">複製</string>
+    <string name="cheat_log_copied">日誌已複製，可直接貼上傳給我</string>
+    <string name="cheat_log_clear">清空</string>
+    <string name="cheat_same_name_title">有 %2$d 個欄位都叫「%1$s」，選一個</string>
+</resources>

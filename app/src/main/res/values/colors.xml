@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用图标底色等品牌色 -->
+    <color name="ic_launcher_background">#525AA0</color>
+    <color name="fab_material_red_500">#f44336</color>
+    <color name="file_picker_accent">#ffb62e</color>
+
+    <!-- ========== Material3 语义色（浅色） ========== -->
+    <color name="md_primary">#4952A5</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#DFE0FF</color>
+    <color name="md_on_primary_container">#00105C</color>
+    <color name="md_primary_pressed">#363E8F</color>
+
+    <color name="md_secondary">#5B5D72</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#E0E1F9</color>
+    <color name="md_on_secondary_container">#181A2C</color>
+
+    <color name="md_tertiary">#77536D</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#FFD7F1</color>
+    <color name="md_on_tertiary_container">#2D1228</color>
+
+    <color name="md_surface">#FBF8FD</color>
+    <color name="md_on_surface">#1B1B1F</color>
+    <color name="md_surface_container">#F2EFF4</color>
+    <color name="md_surface_container_low">#F7F3F8</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_highest">#E7E2EA</color>
+    <color name="md_surface_container_high">#ECE9EF</color>
+    <color name="md_surface_variant">#E3E1EC</color>
+    <color name="md_on_surface_variant">#46464F</color>
+
+    <color name="md_outline">#777680</color>
+    <color name="md_outline_variant">#C7C5D0</color>
+
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FFDAD6</color>
+    <color name="md_on_error_container">#410002</color>
+
+    <!-- ========== 旧名兼容（代码里仍有 R.color.xxx 引用） ========== -->
+    <color name="primary">@color/md_primary</color>
+    <color name="primary_dark">@color/md_primary</color>
+    <color name="accent">@color/md_primary</color>
+    <color name="background">@color/md_surface</color>
+    <color name="text_primary">@color/md_on_surface</color>
+    <color name="text_secondary">@color/md_on_surface_variant</color>
+    <color name="btn_bg_normal">@color/md_primary</color>
+    <color name="btn_bg_pressed">@color/md_primary_pressed</color>
+    <color name="config_card">@color/md_surface_container</color>
+
+</resources>

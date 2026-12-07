@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        主题基类换成 Theme.Material3.DayNight。
+        AppTheme / AppTheme.NoActionBar 两个名字保持不变，AndroidManifest 无需改动。
+        旧名兼容色（primary / accent / background ...）已在 colors.xml 里映射到 M3 token，
+        因此 bg_button、bg_config_card 这些老资源不用动。
+    -->
+    <style name="AppTheme" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/md_tertiary</item>
+        <item name="colorOnTertiary">@color/md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/md_on_tertiary_container</item>
+
+        <item name="colorSurface">@color/md_surface</item>
+        <!-- 必须落到具体色：写成 ?attr/colorOnSurface 就是自引用，
+             选「默认」配色（不套 overlay）时解析主题会无限递归 → StackOverflowError 闪退 -->
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+        <!-- 六档 surface container：M3 用它们表达层级，不是随便挑一个用 -->
+        <item name="colorSurfaceContainerLowest">@color/md_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/md_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/md_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/md_surface_container_highest</item>
+
+        <item name="colorOutline">@color/md_outline</item>
+        <item name="colorOutlineVariant">@color/md_outline_variant</item>
+        <item name="colorError">@color/md_error</item>
+        <item name="colorOnError">@color/md_on_error</item>
+        <item name="colorErrorContainer">@color/md_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_on_error_container</item>
+
+        <!-- 兼容旧代码里对 colorAccent 的依赖 -->
+        <item name="colorAccent">@color/md_primary</item>
+
+        <item name="actionBarStyle">@style/Widget.App.ActionBar</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.App.ActionBar</item>
+        <item name="actionBarSize">64dp</item>
+
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay.App</item>
+        <item name="android:colorBackground">@color/md_surface</item>
+        <item name="android:windowBackground">@color/md_surface</item>
+        <item name="android:statusBarColor">@color/md_surface</item>
+        <item name="android:navigationBarColor">@color/md_surface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">@bool/light_status_bar</item>
+
+        <item name="buttonStyle">@style/ButtonStyle</item>
+        <item name="bg_config_card">@drawable/bg_config_card</item>
+        <item name="textColorPrimary">?attr/colorOnSurface</item>
+        <item name="textColorSecondary">?attr/colorOnSurfaceVariant</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar" parent="AppTheme">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.AppTheme.OverflowMenu</item>
+        <item name="textAppearancePopupMenuHeader">@style/PopupMenuTextAppearanceHeader</item>
+        <item name="textAppearanceSmallPopupMenu">@style/PopupMenuTextAppearanceSmall</item>
+        <item name="textAppearanceLargePopupMenu">@style/PopupMenuTextAppearanceLarge</item>
+    </style>
+
+    <!-- MD3 顶栏：Surface 底色 + OnSurface 标题 + 无阴影，不再是紫色 AppCompat 条 -->
+    <style name="Widget.App.ActionBar" parent="Widget.AppCompat.ActionBar.Solid">
+        <item name="background">?attr/colorSurface</item>
+        <item name="elevation">0dp</item>
+        <item name="titleTextStyle">@style/TextAppearance.App.ToolbarTitle</item>
+        <item name="subtitleTextStyle">@style/TextAppearance.App.ToolbarSubtitle</item>
+    </style>
+
+    <style name="TextAppearance.App.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="TextAppearance.App.ToolbarSubtitle" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="ThemeOverlay.App.ActionBar" parent="ThemeOverlay.Material3.ActionBar">
+        <item name="colorControlNormal">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+    </style>
+
+    <!--
+        设置页保持 androidx.preference（所有原生设置项、图标、开关逻辑都不动），
+        只把配色映射到 M3 角色：主色做控件激活色，标题 OnSurface、摘要 OnSurfaceVariant。
+    -->
+    <style name="PreferenceThemeOverlay.App" parent="PreferenceThemeOverlay">
+        <item name="preferenceStyle">@style/Preference.M3</item>
+        <item name="dialogPreferenceStyle">@style/Preference.M3</item>
+        <item name="preferenceCategoryStyle">@style/Preference.M3.Category</item>
+        <item name="switchPreferenceCompatStyle">@style/Preference.SwitchPreferenceCompat.App</item>
+        <item name="checkBoxPreferenceStyle">@style/Preference.CheckBoxPreference.App</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="colorControlHighlight">?attr/colorPrimary</item>
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+        <item name="android:textColorSecondary">?attr/colorOnSurfaceVariant</item>
+        <item name="android:colorBackground">?attr/colorSurface</item>
+    </style>
+
+
+    <!-- 板块自带的 M3 顶栏 -->
+    <style name="Widget.App.Toolbar" parent="Widget.Material3.Toolbar.OnSurface">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="elevation">0dp</item>
+        <item name="titleTextAppearance">@style/TextAppearance.App.ToolbarTitle</item>
+        <item name="titleCentered">false</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.App.ToolbarSubtitle</item>
+    </style>
+
+    <!-- M3 搜索框：28dp 圆角、无描边、常显不折叠，两个板块共用同一套外观 -->
+    <style name="Widget.App.SearchBox" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="hintEnabled">false</item>
+        <item name="boxBackgroundColor">?attr/colorSurfaceContainerHigh</item>
+        <item name="boxCornerRadiusTopStart">28dp</item>
+        <item name="boxCornerRadiusTopEnd">28dp</item>
+        <item name="boxCornerRadiusBottomStart">28dp</item>
+        <item name="boxCornerRadiusBottomEnd">28dp</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="startIconDrawable">@drawable/ic_search</item>
+        <item name="startIconTint">?attr/colorOnSurfaceVariant</item>
+        <item name="endIconMode">clear_text</item>
+        <item name="endIconTint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- 设置项统一换成 M3 行布局，key 与逻辑仍由 androidx.preference 管理 -->
+    <style name="Preference.M3" parent="Preference">
+        <item name="android:layout">@layout/preference_m3</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="Preference.M3.Category" parent="Preference.Category">
+        <item name="android:layout">@layout/preference_m3_category</item>
+    </style>
+
+    <style name="Preference.SwitchPreferenceCompat.App" parent="Preference.SwitchPreferenceCompat">
+        <item name="android:layout">@layout/preference_m3_switch</item>
+        <item name="android:widgetLayout">@layout/preference_widget_material_switch</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="Preference.CheckBoxPreference.App" parent="Preference.CheckBoxPreference">
+        <item name="android:layout">@layout/preference_m3_switch</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <!-- 底部导航的选中指示胶囊 -->
+    <style name="Widget.App.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/colorSecondaryContainer</item>
+    </style>
+
+    <!-- 应用图标圆角（ShapeableImageView 用） -->
+    <!-- 强制正方形容器 + 50% 圆角 = 正圆，压过 icon button 样式自带的内缩与最小尺寸 -->
+    <style name="ShapeAppearanceOverlay.AppCircle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.AppIcon" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24%</item>
+    </style>
+
+    <style name="Widget.AppTheme.OverflowMenu" parent="Widget.MaterialComponents.PopupMenu.Overflow">
+        <item name="android:popupBackground">?attr/colorSurfaceContainer</item>
+        <item name="overlapAnchor">false</item>
+    </style>
+
+    <style name="PopupMenuTextAppearanceHeader" parent="TextAppearance.AppCompat.Widget.PopupMenu.Header">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="PopupMenuTextAppearanceSmall" parent="TextAppearance.AppCompat.Widget.PopupMenu.Small">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="PopupMenuTextAppearanceLarge" parent="TextAppearance.AppCompat.Widget.PopupMenu.Large">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+
+    <style name="FilePickerAlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorAccent">@color/file_picker_accent</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="ConfigTitleTextStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="SwitchStyle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+
+    <style name="EditTextStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:minHeight">@dimen/height_config_row</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_m3_select</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColorHint">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="ButtonStyle" parent="Widget.Material3.Button">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+    </style>
+
+    <style name="ImageButtonStyle" parent="Widget.Material3.Button.IconButton">
+        <item name="android:minWidth">40dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:tint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- 配置页的内联下拉：M3 填充字段外观，40dp 高，右侧展开箭头 -->
+    <style name="Widget.App.Select" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/height_config_row</item>
+        <item name="android:background">@drawable/bg_m3_select</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAppearance">@style/TextAppearance.Material3.BodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:drawableEnd">@drawable/ic_arrow_drop_down</item>
+        <item name="android:drawablePadding">4dp</item>
+        <item name="android:popupBackground">?attr/colorSurfaceContainerHigh</item>
+    </style>
+
+    <style name="AppInfoLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:layout_marginTop">10dp</item>
+    </style>
+
+    <style name="AppInfoValue" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextViewVendor" parent="Widget.AppCompat.TextView" />
+
+    <!-- 在线列表里的小标签 -->
+    <style name="TextAppearance.App.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- 主题页色卡：56dp 方块，12dp 圆角 -->
+    <style name="ShapeAppearance.App.Swatch" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

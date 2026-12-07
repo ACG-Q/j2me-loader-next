@@ -1,0 +1,7 @@
+{
+  "id": "iwkk",
+  "name": "java.iwkk.cn",
+  "base": "https://java.iwkk.cn",
+  "hosts": ["java.iwkk.cn"],
+  "script": "iwkk.js"
+}

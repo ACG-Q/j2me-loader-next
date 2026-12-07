@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 分组标题：最近运行 / 全部游戏。M3 允许分区标题用主色做强调（tonal accent），这里保留 -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/section_title"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="20dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="6dp"
+    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+    android:textColor="?attr/colorPrimary" />

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_emulator">模拟器</string>
+    <string name="tab_library">游戏库</string>
+    <string name="online_search_hint">搜索游戏名</string>
+    <string name="online_download">下载</string>
+    <string name="online_empty">没有匹配的游戏</string>
+    <string name="online_loading_failed">加载失败：%1$s</string>
+    <string name="online_downloading">下载中 %1$d%%</string>
+    <string name="online_downloaded">已完成 · 点击安装</string>
+    <string name="online_installed">已安装 · %1$s</string>
+    <string name="online_download_failed">下载失败：%1$s</string>
+    <string name="online_source_unavailable">源脚本不可用：%1$s</string>
+
+    <!-- 多选 -->
+    <string name="online_selected_count">已选 %1$d 项</string>
+    <string name="online_download_selected">下载所选</string>
+    <string name="online_cancel_selection">取消选择</string>
+    <string name="online_selection_added">已加入下载队列：%1$d 项</string>
+
+    <!-- 下载队列 -->
+    <string name="online_queue">下载队列</string>
+    <string name="online_queue_empty">队列是空的</string>
+    <string name="online_queue_clear">清理已结束</string>
+    <string name="online_tap_to_cancel">下载中，点击取消</string>
+    <string name="online_tap_to_retry">失败：%1$s（点击重试）</string>
+    <string name="online_state_canceled">已取消</string>
+    <string name="online_state_waiting">排队中</string>
+    <string name="online_sources">源脚本</string>
+    <string name="online_sources_hint">点一行编辑脚本，长按可启用 / 重置 / 删除。脚本只允许 host.net() 访问白名单域名。</string>
+    <string name="online_sources_empty">还没有可用的源</string>
+    <string name="online_source_new">新建源</string>
+    <string name="online_source_edit">编辑源</string>
+    <string name="online_source_in_use">使用中</string>
+    <string name="online_source_activate">启用</string>
+    <string name="online_source_activated">已启用：%1$s</string>
+    <string name="online_source_delete">删除</string>
+    <string name="online_source_delete_message">删除源《%1$s》及其脚本文件？</string>
+    <string name="online_source_reset">重置为内置版本</string>
+    <string name="online_source_reset_done">已恢复内置脚本</string>
+    <string name="online_source_state_ok">脚本 %1$d KB</string>
+    <string name="online_source_state_invalid">配置或脚本有问题</string>
+    <string name="online_source_invalid">源不可用：%1$s</string>
+    <string name="online_source_saved">已保存</string>
+    <string name="online_source_load_failed">读取失败：%1$s</string>
+    <string name="online_source_check_failed">脚本校验未通过：%1$s</string>
+    <string name="online_source_error_script">脚本不能为空</string>
+    <string name="online_source_save">保存</string>
+    <string name="online_categories_all">全部</string>
+    <string name="online_categories_failed">分类加载失败：%1$s</string>
+    <string name="online_source_test">试跑一次（搜索）</string>
+    <string name="online_source_test_title">试跑结果</string>
+    <string name="online_source_test_empty">编辑框是空的，先写脚本。</string>
+    <string name="online_source_test_ok">搜索成功 · total=%1$d · 本页 %2$d 条</string>
+    <string name="online_source_test_failed">试跑失败：%1$s</string>
+    <string name="online_source_test_no_host">脚本里找不到 https 地址，试跑没法联网。</string>
+    <string name="online_source_test_logs">看日志</string>
+    <string name="online_source_logs">调试日志</string>
+    <string name="online_source_logs_all">调试日志 · 全部源</string>
+    <string name="online_source_logs_hint">脚本里的 host.log()、每次 host.net() 请求和异常都会记在这里，单源最多保留 64KB。</string>
+    <string name="online_source_logs_empty">还没有日志。先在脚本里加 host.log(...)，或让列表加载一次。</string>
+    <string name="online_source_logs_copy">复制全部</string>
+    <string name="online_source_logs_clear">清空</string>
+    <string name="online_source_logs_copied">日志已复制</string>
+    <string name="online_source_help">开发帮助</string>
+    <string name="online_source_help_tip">把站点交给 AI，自动生成可用脚本</string>
+    <string name="online_ai_prompt_copied">AI 辅助开发 Prompt 已复制</string>
+    <string name="online_sources_manage">源脚本管理</string>
+    <string name="online_source_saved_as">已保存：%1$s</string>
+    <string name="online_source_revert">还原</string>
+    <string name="online_refresh">强制刷新</string>
+    <string name="online_cache_cleared">已清空缓存，正在重新加载</string>
+    <string name="online_cache_offline">网络不可用，当前显示缓存数据</string>
+</resources>
