@@ -93,6 +93,10 @@ keystore.properties
 app/build/outputs/apk/open/release/J2ME_Loader_Next-<versionName>-open-release.apk
 ```
 
+release 变体开启了 `minifyEnabled`、`shrinkResources` 与 R8 full mode（AGP 9 默认行为，
+不再设置已废弃的 `android.enableR8.fullMode`）。Rhino、在线源、Acra 等依赖反射的类
+在 `app/proguard-rules.pro` 中有对应的 keep 规则；新增反射驱动的库时要同步补充。
+
 其他常用变体：
 
 | 任务 | 产物 |
@@ -163,6 +167,8 @@ base64 -i release.jks -o release.jks.b64
 
 ### 发布一个版本
 
+先改 `app/build.gradle` 里的 `versionCode` / `versionName`，再提交并打 tag：
+
 ```bash
 git tag v1.9.2
 git push origin v1.9.2
@@ -174,6 +180,34 @@ git push origin v1.9.2
 - `SHA256SUMS.txt`。
 
 也可以先在 Actions 页面手动运行一次，确认 APK 能正常构建，再打 tag。
+
+### 一键发版脚本
+
+`scripts/release.py` 把“改版本号 → 提交 → 打 tag → 推送”合并成一步，
+需要 Python 3.8+，只依赖标准库。
+
+```bash
+# 在当前版本上自增并发布
+python scripts/release.py --bump patch    # 1.9.1 -> 1.9.2
+python scripts/release.py --bump minor    # 1.9.1 -> 1.10.0
+python scripts/release.py --bump major    # 1.9.1 -> 2.0.0
+
+# 指定版本号
+python scripts/release.py 1.9.3
+```
+
+可选参数：
+
+| 参数 | 说明 |
+| --- | --- |
+| `--dry-run` | 只打印将要发生的变更 |
+| `--version-code N` | 手动指定 versionCode（默认当前值 +1） |
+| `-y, --yes` | 跳过确认提示 |
+
+脚本会先校验：当前分支为 `master`、工作区干净、`origin` 存在、tag 未占用、
+新版本号大于旧版本。任何一项不满足都会中止，不会产生提交。
+
+推送 `v*` tag 后，GitHub Actions 自动构建 `open` 与 `fdroid` 两个 release 包并发布。
 
 ---
 

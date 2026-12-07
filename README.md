@@ -136,6 +136,12 @@ git submodule update --init --recursive
 3. 运行 `./gradlew :app:assembleOpenRelease`；
 4. 推送到 `v*` tag 后，GitHub Actions 会自动构建并发布 APK。
 
+发版可以直接用脚本，它会改好版本号、提交、打 tag 并推送：
+
+```bash
+python scripts/release.py --bump patch
+```
+
 `*.jks`、`*.keystore`、`keystore.properties` 等敏感文件已在 `.gitignore` 中忽略。
 完整步骤、GitHub Secrets 配置与故障排查见
 **[构建、签名与发布](docs/building-and-releasing.md)**。
@@ -152,6 +158,7 @@ git submodule update --init --recursive
 ├── dexlib/                      DEX 转换工具
 ├── metadata/                    F-Droid / 商店元数据
 ├── screenshots/                 README 截图
+├── scripts/                     发版与维护脚本
 ├── docs/                        开发与发布文档
 └── .github/workflows/           自动构建与发布
 ```
