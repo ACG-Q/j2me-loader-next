@@ -126,7 +126,7 @@ Windows PowerShell 同样直接运行：
 1. `actions/checkout@v7`，`fetch-depth: 0`（dev 变体需要 `git rev-list` 计数）；
 2. `actions/setup-java@v6` 安装 Temurin JDK 21；
 3. `gradle/actions/setup-gradle@v6` 配置 Gradle 缓存并校验 Wrapper；
-4. 安装 `platforms;android-37` 与 `ndk;29.0.14206865`；
+4. 安装 `platforms;android-37.0`、`build-tools;37.0.0` 与 `ndk;29.0.14206865`；
 5. 从 Secrets 还原 `release.jks`，写出 `keystore.properties`；
 6. 矩阵构建 `open`、`fdroid` 两个 release 变体；
 7. `actions/upload-artifact@v7` 上传 APK；
